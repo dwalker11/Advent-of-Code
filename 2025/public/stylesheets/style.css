@@ -1,0 +1,18 @@
+:root {
+  --pico-font-size: 100%;
+}
+
+body {
+  padding: 50px;
+}
+
+button[type=submit] {
+  width: initial;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 1rem 4rem;
+}
+
