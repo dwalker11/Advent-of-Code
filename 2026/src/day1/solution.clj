@@ -1,7 +1,9 @@
-(require '[clojure.string :as str])
+(ns day1.solution
+  (:require [clojure.java.io :as io]
+            [clojure.string :as str]))
 
 (def input
-  (str/split (slurp "input/day1.txt") #"\n"))
+  (str/split (slurp (io/resource "day1/input.txt")) #"\n"))
 
 (defn build-hash
   []

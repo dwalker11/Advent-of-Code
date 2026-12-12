@@ -10,7 +10,7 @@ My solutions and work in progress for [Advent of Code](https://adventofcode.com/
 | [2022](2022/) | JavaScript | Days 1–9, each with a `solution.js` and `input.txt` |
 | [2024](2024/) | Python | Days 1–5, with [tests for Day 5](2024/day5/test_solution.py) |
 | [2025](2025/) | JavaScript | An Express web app and a [partial Day 1 solution](2025/solutions/day1.js) |
-| [2026](2026/) | Clojure | Day 1 and 2 files in [src/](2026/src/) with puzzle inputs in [inputs/](2026/inputs/) |
+| [2026](2026/) | Clojure | Days 1 and 2, each with a `solution.clj` and `input.txt` in [src/](2026/src/) |
 
 ## Run a solution
 

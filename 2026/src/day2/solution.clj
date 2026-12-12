@@ -1,4 +1,4 @@
-(ns day2
+(ns day2.solution
   (:require [clojure.java.io :as io]))
 
 (def stations (vec "roygbv"))
@@ -9,7 +9,7 @@
      (cons (get-pos position) (stations-seq (inc position))))))
 
 (defn main []
-  (with-open [rdr (io/reader "inputs/day2.txt")]
+  (with-open [rdr (io/reader (io/resource "day2/input.txt"))]
     (loop [steps 0 n (.read rdr)]
       (if (= n -1)
         steps
